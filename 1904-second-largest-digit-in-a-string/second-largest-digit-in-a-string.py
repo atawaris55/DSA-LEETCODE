@@ -8,12 +8,14 @@ class Solution(object):
 
         if len(my_list)<2:
             return -1
-        fi=-1
-        se=-1
-        for i in my_list :
-            if i>=fi:
-                se=fi
-                fi=i
-            elif i>se:
-                se=i
-        return se
+        # fi=-1
+        # se=-1
+        # for i in my_list :
+        #     if i>=fi:
+        #         se=fi
+        #         fi=i
+        #     elif i>se:
+        #         se=i
+        # return se
+        my_list.sort()
+        return my_list[-2]
